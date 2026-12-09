@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.1",
-  "notes": "업데이트 설치 및 재시작 버튼",
+  "version": "1.5.2",
+  "notes": "사용자 지정 전역 단축키: 설정에서 지정·해제·기본값 복원, 기존 일반 단축키 충돌 방지",
   "assets": {
     "macos-arm64": {
-      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.1/WindowMirror-macOS-1.5.1-arm64.zip",
-      "sha256": "9a0076899954ad6287a65b094bc167d28e541e3ed251331e41a64d6eaf6906be",
-      "size": 958895
+      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.2/WindowMirror-macOS-1.5.2-arm64.zip",
+      "sha256": "8a20ee692f9e9868928eff3da73abd9f5a8ea4af0734ab32f50931b55e6443cf",
+      "size": 726771
     },
     "windows-x64": {
-      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.1/WindowMirror-Windows-1.5.1-x64.zip",
-      "sha256": "eba989c1b0d38c4651cf27cd310f5ff0d38b4ddfe347df6888ad8ff1884a18da",
-      "size": 66103621
+      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.2/WindowMirror-Windows-1.5.2-x64.zip",
+      "sha256": "1bdb87b42dae8f39eda8810faf95b3bbc96a47509fd54ce56c9eb8acc0ce6d85",
+      "size": 66136360
     }
   }
 }
