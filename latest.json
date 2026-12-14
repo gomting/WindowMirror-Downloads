@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.2",
-  "notes": "사용자 지정 전역 단축키: 설정에서 지정·해제·기본값 복원, 기존 일반 단축키 충돌 방지",
+  "version": "1.5.3",
+  "notes": "macOS 미러링 시작·보조 창 전환 지연 개선: 창 목록 중복 조회 제거, 시작 중 상태 표시",
   "assets": {
     "macos-arm64": {
-      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.2/WindowMirror-macOS-1.5.2-arm64.zip",
-      "sha256": "8a20ee692f9e9868928eff3da73abd9f5a8ea4af0734ab32f50931b55e6443cf",
-      "size": 726771
+      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.3/WindowMirror-macOS-1.5.3-arm64.zip",
+      "sha256": "c3908695539d4f03e77f8b3607334575bdf195eefd39a7a20e4bc61474c88283",
+      "size": 728312
     },
     "windows-x64": {
-      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.2/WindowMirror-Windows-1.5.2-x64.zip",
-      "sha256": "1bdb87b42dae8f39eda8810faf95b3bbc96a47509fd54ce56c9eb8acc0ce6d85",
-      "size": 66136360
+      "url": "https://github.com/gomting/WindowMirror-Downloads/releases/download/v1.5.3/WindowMirror-Windows-1.5.3-x64.zip",
+      "sha256": "ded4ac4558a25447fdcc4bcc7321245967f0f555b2e2b8bda0ac5a10bb691ee0",
+      "size": 66136252
     }
   }
 }
